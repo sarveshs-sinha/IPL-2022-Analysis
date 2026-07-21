@@ -8,7 +8,7 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Plots-purple?style=for-the-badge)
 
-### 📊 IPL Match Analysis with Python, Pandas & Visualization
+### 📊 IPL Match Analysis with Python, Pandas & Visualization...
 
 </div>
 
